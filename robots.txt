@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vihaan-dk-portfolio-tpvv.vercel.app/sitemap.xml
